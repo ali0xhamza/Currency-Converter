@@ -55,7 +55,7 @@ Currency-Converter/
 
 1. Clone the repository:
    ```bash
-git clone https://github.com/ali0xhamza/Currency-Converter.git
+   git clone https://github.com/ali0xhamza/Currency-Converter.git
 
 2. Navigate to the project folder:
 
