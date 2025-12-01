@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter - Pakistan Friendly</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">PK Currency Converter</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Convert Your Currency</h1>
+        <form id="converter-form">
+            <label for="quantity">Amount:</label>
+            <input type="number" id="quantity" min="1" placeholder="Enter amount">
+
+            <label for="currency">From Currency:</label>
+            <select id="currency">
+                <option value="PKR">Pakistani Rupee (PKR)</option>
+                <option value="USD">US Dollar (USD)</option>
+                <option value="EUR">Euro (EUR)</option>
+            </select>
+
+            <button class="btn" type="submit"><i class="fa-solid fa-dollar-sign"></i> Convert</button>
+        </form>
+
+        <div class="output">
+            <h2>Converted Values</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Currency</th>
+                        <th>Code</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 PK Currency Converter. All Rights Reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
